@@ -13,7 +13,7 @@ categories:
       - 'fix'
 
 # This defines the format of the line entry (e.g., [TICKET-123] Short description (@username))
-change-template: '- $TICKET (@$AUTHOR)'
+change-template: '- $TITLE (@$AUTHOR)'
 
 # How to bump the version number based on labels
 version-resolver:
