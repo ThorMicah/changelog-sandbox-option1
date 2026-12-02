@@ -10,4 +10,4 @@ num_float = random.random()
 num_uniform = random.uniform(2.5, 10.0)
 
 # 4. Random integer with a step (e.g., even numbers from 0 to 8)
-num_step = random.randrange(0, 12, 9)
+num_step = random.randrange(0, 22, 9)
