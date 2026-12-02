@@ -38,6 +38,5 @@ template: |
   $CHANGES
 
 replacers:
-  # Finds the cutoff marker and [\s\S]* grabs all remaining text (including newlines)
-  - search: '<!-- CHANGELOG_END -->[\s\S]*'
+  - search: '/\s*<!-- CHANGELOG_END -->[\s\S]*/g'
     replace: ''
