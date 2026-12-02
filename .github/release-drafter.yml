@@ -36,3 +36,8 @@ version-resolver:
 template: |
   ## What's Changed
   $CHANGES
+
+replacers:
+  # Finds the cutoff marker and [\s\S]* grabs all remaining text (including newlines)
+  - search: '<!-- CHANGELOG_END -->[\s\S]*'
+    replace: ''
