@@ -7,7 +7,7 @@ num_int = random.randint(1, 10)
 num_float = random.random()
 
 # 3. Random float within a specific range
-num_uniform = random.uniform(2.5, 10.0)
+num_uniform = random.uniform(2.5, 11.0)
 
 # 4. Random integer with a step (e.g., even numbers from 0 to 8)
 num_step = random.randrange(0, 10, 3)
